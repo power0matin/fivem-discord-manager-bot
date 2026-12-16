@@ -12,6 +12,10 @@
 
 A modular Discord bot for FiveM communities with Twitch/Kick stream notifications, FiveM server status, private support tickets, welcome/goodbye automation, anti-raid protection, roles, server statistics, and restart events.
 
+<p align="center">
+  <a href="https://matinshahabadi.ir/projects/fivem-discord-manager-bot/"><img src="https://img.shields.io/badge/Portfolio-View%20project-0EA5E9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="View project on Matin Shahabadi's portfolio"></a>
+</p>
+
 ## Requirements
 
 - Node.js **22+**
